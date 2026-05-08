@@ -53,8 +53,3 @@ See [`Docker/README.md`](Docker/README.md) for architecture, prerequisites, back
 - **Do not commit API keys or tokens.** Use `.env`, `api_keys.env`, or NRP prompts only on your machines; keep them out of git.
 - Confirm `git status` shows no secret files before `git push`. Add a `.gitignore` entry for `.env`, `**/api_keys.env`, and similar if you store keys next to these scripts.
 
----
-
-## License
-
-Add a `LICENSE` file if you want this repo to be clearly reusable by others.
