@@ -1,0 +1,22 @@
+{
+  "name": "claude-code",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteEnv": {
+    "CLAUDE_CODE_BACKEND": "ollama"
+  },
+  "postStartCommand": "/usr/local/bin/setup.sh",
+  "postAttachCommand": "echo '[claude-devcontainer] Open a bash terminal (Terminal → New Terminal) to choose Ollama vs NRP and your model. If nothing appears, run: source /usr/local/bin/model-select.sh'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+  "remoteUser": "node"
+}
